@@ -1,0 +1,621 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffe5ef">
+<title>Happy Birthday Oshani Akka</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#fff5f8,#fbd5e2,#fff0f5);
+  color: #9d526e;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%,#ffffffaa,transparent 35%),
+    radial-gradient(circle at 80% 80%,#e9a9c555,transparent 40%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  padding: 40px 25px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.78);
+  border: 1px solid #ffffff;
+  box-shadow: 0 15px 60px #bd668b30,
+              inset 0 0 25px #ffffff;
+  backdrop-filter: blur(15px);
+  animation: appear 1.2s ease;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid #dba5b8;
+  border-radius: 24px;
+  pointer-events: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.top-label {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #b37b8f;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Playfair Display',serif;
+  color: #c66b91;
+  font-size: 39px;
+  line-height: 1.3;
+}
+
+h2 {
+  font-family: 'Playfair Display',serif;
+  font-size: 28px;
+  color: #ae587b;
+  margin: 15px 0;
+}
+
+.script {
+  font-family: 'Great Vibes',cursive;
+  font-size: 48px;
+  color: #bd648a;
+}
+
+p {
+  font-size: 14px;
+  line-height: 2;
+  color: #94677a;
+}
+
+.date {
+  margin: 18px 0;
+  letter-spacing: 5px;
+  font-size: 12px;
+  color: #ae7890;
+}
+
+button {
+  position: relative;
+  z-index: 2;
+  border: 1px solid #f3c3d5;
+  background: linear-gradient(135deg,#d987a8,#bb6487);
+  color: white;
+  padding: 15px 27px;
+  border-radius: 30px;
+  margin-top: 25px;
+  font-family: 'Poppins',sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px #c16d9140;
+  transition: .3s;
+}
+
+button:active {
+  transform: scale(.94);
+}
+
+button:hover {
+  box-shadow: 0 10px 30px #c16d9170;
+}
+
+.hero-flower {
+  font-size: 65px;
+  margin: 12px 0;
+  animation: flower 4s ease-in-out infinite;
+}
+
+@keyframes flower {
+  50% { transform: rotate(10deg) scale(1.1); }
+}
+
+.gift {
+  font-size: 100px;
+  margin: 25px;
+  cursor: pointer;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-15px) rotate(5deg); }
+}
+
+.cake {
+  font-size: 95px;
+  margin: 20px 0;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { filter: drop-shadow(0 0 4px #e9a1c0); }
+  to { filter: drop-shadow(0 0 22px #d97ca5); }
+}
+
+.divider {
+  width: 65%;
+  height: 1px;
+  background: linear-gradient(to right,transparent,#d59ab0,transparent);
+  margin: 22px auto;
+}
+
+.letter {
+  background: #fff8fa;
+  border: 1px solid #ebc5d3;
+  padding: 22px 16px;
+  border-radius: 18px;
+  margin-top: 20px;
+  box-shadow: 0 5px 20px #c47c9830;
+  animation: appear 1.5s ease;
+}
+
+.signature {
+  font-family: 'Great Vibes',cursive;
+  font-size: 32px;
+  color: #bd648a;
+  margin-top: 15px;
+}
+
+.footer {
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 30px;
+  color: #b88b9e;
+}
+
+.float {
+  position: fixed;
+  bottom: -40px;
+  z-index: 10;
+  pointer-events: none;
+  animation: rise linear forwards;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.butterfly {
+  position: fixed;
+  z-index: 1;
+  font-size: 25px;
+  pointer-events: none;
+  animation: fly 12s linear infinite;
+}
+
+@keyframes fly {
+  0% { transform: translate(-10vw,90vh) rotate(0deg); }
+  50% { transform: translate(50vw,40vh) rotate(30deg); }
+  100% { transform: translate(110vw,-10vh) rotate(-30deg); }
+}
+
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 1;
+  color: #d9a44d;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.5); }
+  to { opacity: 1; transform: scale(1.4); }
+}
+
+#fireworks {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 20;
+}
+
+.final-title {
+  font-family: 'Great Vibes',cursive;
+  font-size: 40px;
+  color: #c46a91;
+}
+
+</style>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<div class="container">
+
+<!-- WELCOME SCREEN -->
+
+<section class="card" id="welcome">
+
+<div class="top-label">A BEAUTIFUL DAY • A SPECIAL PERSON</div>
+
+<div class="hero-flower">🌸</div>
+
+<h1>Happy Birthday</h1>
+
+<div class="script">Oshani Akka</div>
+
+<div class="date">31 • 12 • 2026</div>
+
+<div class="divider"></div>
+
+<p>
+Today is all about celebrating you
+and the happiness you bring to everyone.
+</p>
+
+<button onclick="openGift()">
+OPEN YOUR SURPRISE 🎁
+</button>
+
+<div class="footer">MADE WITH LOVE ❤️</div>
+
+</section>
+
+
+<!-- GIFT SCREEN -->
+
+<section class="card hidden" id="gift">
+
+<div class="top-label">A LITTLE SURPRISE FOR YOU</div>
+
+<h2>Something Special Awaits...</h2>
+
+<div class="gift" onclick="showLetter()">🎁</div>
+
+<p>
+Every beautiful person deserves
+a beautiful surprise.
+</p>
+
+<button onclick="showLetter()">
+UNWRAP YOUR GIFT 💗
+</button>
+
+</section>
+
+
+<!-- LETTER SCREEN -->
+
+<section class="card hidden" id="letter">
+
+<div class="top-label">A MESSAGE FROM THE HEART</div>
+
+<div style="font-size:45px">💌</div>
+
+<h2>A Special Letter</h2>
+
+<div class="letter">
+
+<p>
+Dear Oshani Akka,
+<br><br>
+
+On your special day, I wish you
+endless happiness, beautiful memories
+and countless reasons to smile.
+<br><br>
+
+May every dream you hold close
+turn into something wonderful.
+May your journey be filled with
+love, success and blessings.
+<br><br>
+
+Thank you for being a wonderful
+part of our family.
+<br><br>
+
+Keep smiling, keep shining
+and always stay happy!
+</p>
+
+<div class="signature">With Lots of Love ❤️</div>
+
+</div>
+
+<button onclick="showCake()">
+ONE MORE SURPRISE 🎂
+</button>
+
+</section>
+
+
+<!-- CAKE SCREEN -->
+
+<section class="card hidden" id="cake">
+
+<div class="top-label">YOUR SPECIAL CELEBRATION</div>
+
+<div class="cake">🎂</div>
+
+<h1>Happy 23rd Birthday!</h1>
+
+<div class="script">Oshani Akka</div>
+
+<div class="divider"></div>
+
+<p>
+May this new chapter of your life
+be filled with magical moments,
+wonderful opportunities and
+beautiful surprises.
+</p>
+
+<h2>🎉 Make a Wish! 🎉</h2>
+
+<button onclick="celebrate()">
+START THE CELEBRATION ✨
+</button>
+
+</section>
+
+
+<!-- FINAL SCREEN -->
+
+<section class="card hidden" id="final">
+
+<div class="top-label">A DAY TO REMEMBER</div>
+
+<div style="font-size:60px">🌹</div>
+
+<div class="final-title">Happy Birthday</div>
+
+<h1>OSHANI AKKA ❤️</h1>
+
+<div class="divider"></div>
+
+<p>
+Wishing you a year as beautiful
+and wonderful as your heart.
+<br><br>
+May happiness follow you
+wherever you go.
+</p>
+
+<div style="font-size:38px;margin-top:20px">
+🌸 🦋 💗 🦋 🌸
+</div>
+
+<h2>Stay Blessed Always!</h2>
+
+<div class="footer">
+WITH LOVE, ALWAYS ❤️
+</div>
+
+<button onclick="celebrate()">
+CELEBRATE AGAIN 🎉
+</button>
+
+</section>
+
+</div>
+
+
+<script>
+
+// SCREEN CONTROL
+
+function switchScreen(oldId,newId) {
+  document.getElementById(oldId).classList.add("hidden");
+  document.getElementById(newId).classList.remove("hidden");
+  window.scrollTo(0,0);
+}
+
+function openGift() {
+  switchScreen("welcome","gift");
+}
+
+function showLetter() {
+  switchScreen("gift","letter");
+}
+
+function showCake() {
+  switchScreen("letter","cake");
+}
+
+
+// FLOATING FLOWERS AND HEARTS
+
+const decorations = [
+  "🌸","🌹","💕","✨","🌷","💗","🩷","🌺"
+];
+
+function createFloat() {
+
+  const item = document.createElement("div");
+
+  item.className = "float";
+  item.textContent =
+    decorations[Math.floor(Math.random()*decorations.length)];
+
+  item.style.left = Math.random()*100 + "vw";
+  item.style.fontSize = (16+Math.random()*25) + "px";
+  item.style.animationDuration = (5+Math.random()*6) + "s";
+
+  document.body.appendChild(item);
+
+  setTimeout(()=>item.remove(),12000);
+}
+
+setInterval(createFloat,1000);
+
+
+// BUTTERFLIES
+
+function createButterfly() {
+  const butterfly = document.createElement("div");
+
+  butterfly.className = "butterfly";
+  butterfly.textContent = "🦋";
+  butterfly.style.top = Math.random()*70 + "vh";
+  butterfly.style.animationDuration = (10+Math.random()*10) + "s";
+
+  document.body.appendChild(butterfly);
+
+  setTimeout(()=>butterfly.remove(),22000);
+}
+
+setInterval(createButterfly,4000);
+
+
+// GOLDEN SPARKLES
+
+function createSparkle() {
+
+  const sparkle = document.createElement("div");
+
+  sparkle.className = "sparkle";
+  sparkle.textContent = "✦";
+
+  sparkle.style.left = Math.random()*100 + "vw";
+  sparkle.style.top = Math.random()*100 + "vh";
+  sparkle.style.fontSize = (10+Math.random()*15) + "px";
+
+  document.body.appendChild(sparkle);
+
+  setTimeout(()=>sparkle.remove(),3000);
+}
+
+setInterval(createSparkle,700);
+
+
+// FIREWORKS
+
+const canvas = document.getElementById("fireworks");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+let fireworksRunning = false;
+
+function resizeCanvas() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+window.addEventListener("resize",resizeCanvas);
+
+function burst(x,y) {
+
+  for(let i=0;i<45;i++) {
+
+    const angle = Math.random()*Math.PI*2;
+    const speed = 1+Math.random()*5;
+
+    particles.push({
+      x:x,
+      y:y,
+      vx:Math.cos(angle)*speed,
+      vy:Math.sin(angle)*speed,
+      life:1,
+      size:2+Math.random()*3,
+      color:["#f4a5c4","#e8bd6b","#ffffff","#d987a8"]
+        [Math.floor(Math.random()*4)]
+    });
+  }
+}
+
+function animateFireworks() {
+
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+
+  particles.forEach((p,index)=> {
+
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += .025;
+    p.life -= .012;
+
+    ctx.globalAlpha = Math.max(0,p.life);
+    ctx.fillStyle = p.color;
+
+    ctx.beginPath();
+    ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+    ctx.fill();
+
+    if(p.life<=0) particles.splice(index,1);
+  });
+
+  ctx.globalAlpha=1;
+
+  if(fireworksRunning || particles.length>0) {
+    requestAnimationFrame(animateFireworks);
+  } else {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+  }
+}
+
+function celebrate() {
+
+  switchScreen("cake","final");
+
+  fireworksRunning = true;
+
+  for(let i=0;i<7;i++) {
+    setTimeout(()=> {
+      burst(
+        Math.random()*canvas.width,
+        Math.random()*canvas.height*.6
+      );
+    },i*400);
+  }
+
+  if(particles.length===0) {
+    requestAnimationFrame(animateFireworks);
+  }
+
+  for(let i=0;i<70;i++) {
+    setTimeout(createFloat,i*40);
+  }
+
+  setTimeout(()=> {
+    fireworksRunning=false;
+  },4500);
+}
+
+</script>
+
+</body>
+</html>
